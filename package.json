@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@material/web": "2.4.0",
-    "nuxt": "4.1.0"
+    "nuxt": "4.4.7"
   },
   "devDependencies": {
     "nuxt-ssr-lit": "1.6.32"
